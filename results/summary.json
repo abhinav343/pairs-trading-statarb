@@ -1,0 +1,396 @@
+{
+  "universe": {
+    "n_tickers": 50,
+    "sectors": [
+      "Banks",
+      "Energy",
+      "Semis",
+      "Staples",
+      "Utilities"
+    ]
+  },
+  "in_sample": {
+    "period": [
+      "2011-01-01",
+      "2018-12-31"
+    ],
+    "n_configs": 24,
+    "best_config": "cointegration|rank|F126|in2.5|out0.0|kalman",
+    "best": {
+      "start": "2011-01-03",
+      "end": "2018-12-31",
+      "days": 2012,
+      "annual_return": 0.0044302103478675026,
+      "annual_vol": 0.01830050734875569,
+      "sharpe": 0.2506804832313532,
+      "sortino": 0.39331249164703685,
+      "max_drawdown": -0.02946101818457869,
+      "hit_rate_days": 0.49426934097421205,
+      "skew": 1.9919819048867602,
+      "excess_kurtosis": 29.68547751429825,
+      "calmar": 0.15037533055074406,
+      "sharpe_ci95": [
+        -0.32274715679867766,
+        0.7799978050065796
+      ],
+      "p_sharpe_le_0_bootstrap": 0.1825,
+      "alpha_annual": 0.003867013840859172,
+      "alpha_t": 0.6903565066060846,
+      "beta": 0.006166298572298118,
+      "beta_t": 1.3106914430171785,
+      "correlation": 0.04887684840135543
+    },
+    "deflated_sharpe": {
+      "sr_per_period": 0.015791386123039472,
+      "sr0_per_period": 0.026602204053640534,
+      "n_trials": 24,
+      "dsr": 0.31132065666213304,
+      "psr_vs_zero": 0.7638761614677714
+    },
+    "median_sharpe_across_configs": -0.3696867409046747,
+    "distance_method": {
+      "start": "2011-01-03",
+      "end": "2018-12-31",
+      "days": 2012,
+      "annual_return": -0.007885553101278031,
+      "annual_vol": 0.009917214824180119,
+      "sharpe": -0.793319717507199,
+      "sortino": -1.0469580304755721,
+      "max_drawdown": -0.06800185130020797,
+      "hit_rate_days": 0.4714285714285714,
+      "skew": -0.4556954525103295,
+      "excess_kurtosis": 5.935584065366463,
+      "calmar": -0.11596085916051986,
+      "alpha_annual": -0.008152648049108651,
+      "alpha_t": -2.3088923311278147,
+      "beta": 0.002439986776733191,
+      "beta_t": 1.2927181243724353,
+      "correlation": 0.03568942302441353
+    }
+  },
+  "out_of_sample": {
+    "period": [
+      "2019-01-01",
+      "2025-12-31"
+    ],
+    "strategy": {
+      "start": "2019-01-02",
+      "end": "2025-12-30",
+      "days": 1759,
+      "annual_return": 0.002594446719883292,
+      "annual_vol": 0.017613896853673518,
+      "sharpe": 0.15590967520570057,
+      "sortino": 0.21753202637268468,
+      "max_drawdown": -0.05800133977901811,
+      "hit_rate_days": 0.4929203539823009,
+      "skew": -0.3530907113955831,
+      "excess_kurtosis": 11.95703482094078,
+      "calmar": 0.04473080673253394,
+      "sharpe_ci95": [
+        -0.7013240795656212,
+        0.9486081959212527
+      ],
+      "p_sharpe_le_0_bootstrap": 0.3475,
+      "alpha_annual": 0.0002604423807788408,
+      "alpha_t": 0.037881684680147874,
+      "beta": 0.013830526209564372,
+      "beta_t": 1.9392300175937336,
+      "correlation": 0.15530574267145086
+    },
+    "strategy_before_costs": {
+      "start": "2019-01-02",
+      "end": "2025-12-30",
+      "days": 1759,
+      "annual_return": 0.0045987652177279514,
+      "annual_vol": 0.01761025673741536,
+      "sharpe": 0.2693469778650086,
+      "sortino": 0.3791993495480845,
+      "max_drawdown": -0.055078545140081814,
+      "hit_rate_days": 0.5105022831050229,
+      "skew": -0.29313880882309096,
+      "excess_kurtosis": 11.857687391644346,
+      "calmar": 0.08349467485083105,
+      "alpha_annual": 0.0022762831832718725,
+      "alpha_t": 0.33084962428567743,
+      "beta": 0.013726211382347663,
+      "beta_t": 1.9309471521380883,
+      "correlation": 0.15416623087184073
+    },
+    "distance_method": {
+      "start": "2019-01-02",
+      "end": "2025-12-30",
+      "days": 1759,
+      "annual_return": -0.00841330306229171,
+      "annual_vol": 0.01539510833855862,
+      "sharpe": -0.5410991190202821,
+      "sortino": -0.7381250609744743,
+      "max_drawdown": -0.06294233699303198,
+      "hit_rate_days": 0.46760895170789163,
+      "skew": -0.4133919837141269,
+      "excess_kurtosis": 8.253532061718921,
+      "calmar": -0.13366683641287586,
+      "sharpe_ci95": [
+        -1.1744135657962977,
+        0.040170201641455204
+      ],
+      "p_sharpe_le_0_bootstrap": 0.964,
+      "alpha_annual": -0.009821185886925664,
+      "alpha_t": -1.8433364065435098,
+      "beta": 0.008295342310432607,
+      "beta_t": 1.7951358585150752,
+      "correlation": 0.10657511798680536
+    },
+    "strict_fdr_selection": {
+      "start": "2019-01-02",
+      "end": "2025-12-30",
+      "days": 1759,
+      "annual_return": 0.0,
+      "annual_vol": 0.0,
+      "sharpe": NaN,
+      "sortino": NaN,
+      "max_drawdown": 0.0,
+      "hit_rate_days": NaN,
+      "skew": NaN,
+      "excess_kurtosis": NaN,
+      "calmar": NaN,
+      "alpha_annual": 0.0,
+      "alpha_t": NaN,
+      "beta": 0.0,
+      "beta_t": NaN,
+      "correlation": NaN,
+      "n_trades": 0,
+      "pairs_selected_total": 0
+    },
+    "spy_buy_and_hold": {
+      "start": "2019-01-02",
+      "end": "2025-12-30",
+      "days": 1759,
+      "annual_return": 0.173592155835953,
+      "annual_vol": 0.1977899676952537,
+      "sharpe": 0.9086817094992168,
+      "sortino": 1.2856681967976253,
+      "max_drawdown": -0.3371728038211942,
+      "hit_rate_days": 0.5589072282299374,
+      "skew": -0.2946875835640514,
+      "excess_kurtosis": 13.738801852948079,
+      "calmar": 0.5148462564851776
+    },
+    "n_trades": 117,
+    "trade_win_rate": 0.5982905982905983,
+    "median_holding_days": 14.0
+  },
+  "multiple_testing": {
+    "windows": 30,
+    "mean_candidates": 222.7,
+    "mean_naive_rejections": 13.033333333333333,
+    "mean_expected_by_chance": 11.135,
+    "mean_bh_discoveries": 0.5,
+    "windows_with_zero_bh": 22
+  },
+  "pairs_per_window": [
+    {
+      "start": "2019-01-02",
+      "n_pairs": 8,
+      "pairs": [
+        "TFC/STT",
+        "TFC/GS",
+        "D/XEL",
+        "OXY/SLB",
+        "D/ES",
+        "JPM/GS",
+        "D/EXC",
+        "D/PEG"
+      ]
+    },
+    {
+      "start": "2019-07-03",
+      "n_pairs": 10,
+      "pairs": [
+        "PEP/KMB",
+        "EXC/D",
+        "GIS/PEP",
+        "MDLZ/PEP",
+        "AEP/ED",
+        "GIS/PG",
+        "CPB/PEP",
+        "CL/PEP",
+        "MDLZ/KMB",
+        "C/JPM"
+      ]
+    },
+    {
+      "start": "2020-01-02",
+      "n_pairs": 6,
+      "pairs": [
+        "PG/CPB",
+        "ED/DUK",
+        "XOM/CVX",
+        "GIS/HSY",
+        "KLAC/QCOM",
+        "QCOM/NVDA"
+      ]
+    },
+    {
+      "start": "2020-07-02",
+      "n_pairs": 10,
+      "pairs": [
+        "EOG/VLO",
+        "ES/EXC",
+        "WEC/SO",
+        "XEL/PEG",
+        "CL/KMB",
+        "ADI/QCOM",
+        "EOG/MPC",
+        "AMAT/TXN",
+        "ES/AEP",
+        "C/USB"
+      ]
+    },
+    {
+      "start": "2020-12-31",
+      "n_pairs": 8,
+      "pairs": [
+        "COP/OXY",
+        "COP/VLO",
+        "MDLZ/SJM",
+        "D/ED",
+        "PEP/CL",
+        "STT/BAC",
+        "KLAC/MU",
+        "VLO/EOG"
+      ]
+    },
+    {
+      "start": "2021-07-02",
+      "n_pairs": 6,
+      "pairs": [
+        "PEG/WEC",
+        "KO/HSY",
+        "EXC/DUK",
+        "AMAT/TXN",
+        "PEG/D",
+        "STT/USB"
+      ]
+    },
+    {
+      "start": "2021-12-31",
+      "n_pairs": 5,
+      "pairs": [
+        "TXN/AMAT",
+        "MDLZ/CL",
+        "ADI/AMD",
+        "DUK/AEP",
+        "KO/MDLZ"
+      ]
+    },
+    {
+      "start": "2022-07-05",
+      "n_pairs": 10,
+      "pairs": [
+        "EXC/AEP",
+        "GS/USB",
+        "SJM/PG",
+        "PNC/STT",
+        "WFC/BAC",
+        "GS/WFC",
+        "GS/STT",
+        "JPM/WFC",
+        "MS/USB",
+        "GS/MS"
+      ]
+    },
+    {
+      "start": "2023-01-03",
+      "n_pairs": 7,
+      "pairs": [
+        "XEL/AEP",
+        "PEG/ES",
+        "VLO/CVX",
+        "USB/C",
+        "XEL/ES",
+        "ES/D",
+        "PNC/C"
+      ]
+    },
+    {
+      "start": "2023-07-06",
+      "n_pairs": 10,
+      "pairs": [
+        "PSX/SLB",
+        "C/PNC",
+        "C/BAC",
+        "PSX/HAL",
+        "SJM/HSY",
+        "PSX/VLO",
+        "PNC/MS",
+        "BAC/MS",
+        "EXC/WEC",
+        "CL/KMB"
+      ]
+    },
+    {
+      "start": "2024-01-04",
+      "n_pairs": 10,
+      "pairs": [
+        "NVDA/KLAC",
+        "STT/JPM",
+        "STT/GS",
+        "STT/TFC",
+        "HAL/XOM",
+        "STT/WFC",
+        "COP/XOM",
+        "NVDA/QCOM",
+        "NVDA/INTC",
+        "STT/C"
+      ]
+    },
+    {
+      "start": "2024-07-08",
+      "n_pairs": 10,
+      "pairs": [
+        "ES/EXC",
+        "MS/GS",
+        "WEC/EXC",
+        "TFC/C",
+        "DUK/SO",
+        "TFC/MS",
+        "ES/AEP",
+        "ES/D",
+        "TFC/GS",
+        "PNC/JPM"
+      ]
+    },
+    {
+      "start": "2025-01-06",
+      "n_pairs": 10,
+      "pairs": [
+        "PNC/BAC",
+        "USB/WFC",
+        "SJM/GIS",
+        "TFC/WFC",
+        "INTC/MU",
+        "BAC/GS",
+        "TFC/BAC",
+        "STT/WFC",
+        "TFC/C",
+        "STT/C"
+      ]
+    },
+    {
+      "start": "2025-07-10",
+      "n_pairs": 10,
+      "pairs": [
+        "NVDA/KLAC",
+        "BAC/C",
+        "HSY/KMB",
+        "AMD/KLAC",
+        "LRCX/NVDA",
+        "AEP/DUK",
+        "WEC/EXC",
+        "WFC/C",
+        "DUK/EXC",
+        "BAC/WFC"
+      ]
+    }
+  ]
+}

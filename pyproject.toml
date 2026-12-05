@@ -1,0 +1,15 @@
+[project]
+name = "statarb"
+version = "1.0.0"
+description = "Cointegration pairs trading: FDR-controlled pair selection, Kalman hedge ratios, walk-forward backtest and deflated Sharpe ratios."
+authors = [{ name = "Abhinav Gupta" }]
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "pandas>=2.0", "statsmodels>=0.14", "matplotlib>=3.7", "yfinance>=0.2.40"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
