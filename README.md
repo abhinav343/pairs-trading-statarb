@@ -21,7 +21,8 @@ built to answer the question honestly rather than to produce a pretty backtest:
 **1. Most "cointegrated pairs" are statistical noise.** In a typical 12-month window, 13.0 of
 223 same-sector pairs pass a naive 5% cointegration test, but **11.1 would pass by chance even if no
 pair were cointegrated**. After Benjamini–Hochberg control at q = 5%, **22 of 30 windows have no
-discoveries at all** (0.5 on average). A strategy restricted to FDR-controlled pairs never trades.
+discoveries at all** (0.5 on average). With the selected 126-day formation
+window, a strategy restricted to FDR-controlled pairs never trades out of sample.
 
 ![Multiple testing](figures/multiple_testing.png)
 
@@ -41,15 +42,15 @@ from the 0.95 that would indicate a real edge.
 | CAPM β / alpha t-stat | 0.01 / 0.04 | 0.01 / 0.33 | 0.01 / −1.84 | — |
 
 117 trades, 60% winners, median holding period 14 days. The strategy is genuinely market-neutral
-(β ≈ 0, correlation 0.15), but **there is no statistically detectable alpha**: the bootstrap puts a
-35% probability on a true Sharpe ratio ≤ 0. The classic distance method of Gatev, Goetzmann &
+(β ≈ 0, correlation 0.15), but **there is no statistically detectable alpha**: 35% of bootstrap
+resamples have a Sharpe ratio ≤ 0. The classic distance method of Gatev, Goetzmann &
 Rouwenhorst (2006), which earned large excess returns in 1962–2002, loses money after costs. This
 matches the literature on the decay of pairs-trading profits as the strategy became crowded
 (Do & Faff 2010).
 
-**4. Static hedge ratios break down.** Even for textbook pairs such as KO/PEP, the formation-window
-spread drifts outside its historical range in the next six months. The slow Kalman filter (state-noise
-ratio δ = 10⁻⁷) adapts the hedge ratio and is the only family with positive in-sample Sharpe ratios
+**4. Static hedge ratios break down.** For example, with a 2015 formation window the KO/PEP
+spread sat a median 2.6 formation standard deviations from its mean during 2016. The slow Kalman filter
+(state-noise ratio δ = 10⁻⁷) adapts the hedge ratio and is the only family with positive in-sample Sharpe ratios
 (`figures/parameter_grid.png`).
 
 ## Design details
@@ -63,6 +64,8 @@ ratio δ = 10⁻⁷) adapts the hedge ratio and is the only family with positive
   returns are conservative. Hedge-ratio rebalancing is charged transaction costs.
 * **Signals**: enter when |z| crosses the entry level, but never beyond the stop (|z| = 4); exit near
   zero; a stopped-out pair stays flat for the rest of the window.
+* **δ was changed once during development**, from 10⁻⁵ to 10⁻⁷, after in-sample checks (2015–2016) showed
+  that the faster filter absorbed the spread and never traded. That choice is not counted in the 24 trials.
 * **Engle–Granger in both orientations**, keeping the smaller p-value with a Bonferroni factor of 2,
   because the test is not symmetric in y and x.
 * **Deflated Sharpe ratio** (Bailey & López de Prado 2014): the probabilistic Sharpe ratio measured
